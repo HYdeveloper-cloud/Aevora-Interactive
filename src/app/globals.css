@@ -1,40 +1,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 /* Global design tokens: green + black */
+
 :root {
   --font-body: "Inter", sans-serif;
 
-  /* Primary palette */
-  --brand: #22c55e;
-  --brand-rgb: 34, 197, 94;
-  --brand-strong: #16a34a;
-  --brand-deep: #052e16;
-  --brand-soft: #86efac;
-  --brand-tint: #dcfce7;
+  /* Primary Brand Colors */
+  --brand: #3157A4;
+  --brand-rgb: 49, 87, 164;
+  --brand-strong: #24488F;
+  --brand-deep: #172C50;
+  --brand-soft: #6D91E8;
+  --brand-tint: #DCE6FA;
 
-  /* Interface palette */
-  --bg: #050806;
-  --surface: #0b120d;
-  --surface-dark: #070c09;
-  --surface-raised: #101b13;
-  --surface-muted: #16251a;
-  --text-strong: #f4fff6;
-  --text-soft: #093d16cc;
-  --text-muted: #7f9284;
-  --muted-dark: #34443a;
-  --white: #ffffff;
+  /* Interface Background Colors */
+  --bg: #101827;
+  --surface: #1B2942;
+  --surface-dark: #0C1422;
+  --surface-raised: #22334F;
+  --surface-muted: #293C59;
+
+  /* Text Colors */
+  --text-strong: #F1F5FC;
+  --text-soft: #D0DAEA;
+  --text-muted: #98A9C1;
+  --muted-dark: #53647D;
+
+  /* Basic Colors */
+  --white: #FFFFFF;
   --white-rgb: 255, 255, 255;
   --black: #000000;
   --black-rgb: 0, 0, 0;
   --transparent: transparent;
 
-  /* Borders and effects */
-  --border: rgba(187, 247, 208, 0.10);
+  /* Borders and Effects */
+  --border: rgba(180, 202, 240, 0.12);
   --border-dark: rgba(0, 0, 0, 0.46);
-  --border-brand: rgba(var(--brand-rgb), 0.32);
+  --border-brand: rgba(var(--brand-rgb), 0.35);
   --border-accent: var(--border-brand);
 
-  /* Shared component aliases */
+  /* Shared Component Aliases */
   --accent: var(--brand);
   --accent-rgb: var(--brand-rgb);
   --ink: var(--bg);
